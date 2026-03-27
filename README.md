@@ -16,3 +16,8 @@ corresponding preview images.
 | d455_mid_camera_mount | [step](3d_print_assets/d455_mid_camera_mount.step) | <img src="images/d455_mid_camera_mount.png" alt="d455_mid_camera_mount" width="240" /> | Middle mount for the D455 camera. |
 | mid_camera_mount_bottom_fastener | [step](3d_print_assets/mid_camera_mount_bottom_fastener.step) | <img src="images/mid_camera_mount_bottom_fastener.png" alt="mid_camera_mount_bottom_fastener" width="240" /> | Bottom fastener used to secure the middle camera mount. |
 | pointed_gripper(fold_clothes) | [step](3d_print_assets/pointed_gripper(fold_clothes).step) | <img src="images/pointed_gripper(fold_clothes).png" alt="pointed_gripper(fold_clothes)" width="240" /> | A sharper gripper modified from the original version for tasks such as folding clothes. |
+
+## License
+
+RoboOrchard is open-source and licensed under the CC BY 4.0 License. If
+you are interested in contributing, please reach out to us.
