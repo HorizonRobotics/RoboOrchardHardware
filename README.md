@@ -10,18 +10,19 @@ This repository stores 3D-printable hardware assets used by the robotics team.
 
 ## Naming
 
-Use English file names in lowercase with underscores.
+Use English file names in lowercase with underscores. Keep model identifiers
+when needed, and preserve short notes in parentheses.
 
 Examples:
 
-- `camera_mount_v1.step`
-- `gripper_finger_left_v2.step`
-- `calibration_board_holder_v1.stl`
+- `d435_mid_camera_mount(low).step`
+- `pointed_gripper(fold_clothes).step`
+- `calibration_board(assemblable).step`
 
 Suggested pattern:
 
 ```text
-<part_name>_<side?>_v<version>.<ext>
+<model?>_<part_name>(<note?>).<ext>
 ```
 
 ## Notes
