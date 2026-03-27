@@ -1,0 +1,15 @@
+# Common CAD temporary and recovery files
+*.autosave
+*.bak
+*.dwl
+*.dwl2
+*.err
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
