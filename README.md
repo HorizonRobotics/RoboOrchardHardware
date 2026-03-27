@@ -1,4 +1,4 @@
-# Robo Orchard Hardware
+# RoboOrchard Hardware
 
 This repository stores hardware-related assets.
 At the current stage, it mainly contains 3D-printable files and their
