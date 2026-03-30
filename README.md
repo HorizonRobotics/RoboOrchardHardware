@@ -19,5 +19,6 @@ corresponding preview images.
 
 ## License
 
-RoboOrchard is open-source and licensed under the CC BY 4.0 License. If
-you are interested in contributing, please reach out to us.
+Unless otherwise noted, this repository is licensed under the CERN Open
+Hardware Licence Version 2 - Permissive (`CERN-OHL-P-2.0`). See
+[LICENSE](LICENSE) for the full license text.
